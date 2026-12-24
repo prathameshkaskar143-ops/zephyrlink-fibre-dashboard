@@ -1,0 +1,5 @@
+PlanID,PlanName,PlanCategory,SpeedMbps
+P001,Starter 50,Basic,50
+P002,Home 100,Standard,100
+P003,Pro 300,Premium,300
+P004,Max 1G,Ultra,1000
